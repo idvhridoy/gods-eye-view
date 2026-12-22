@@ -18,3 +18,13 @@ Format: `YYYY-MM-DD HH:MM | agent | scope | summary | verification`
   CHANGELOG.md, TESTING.md, DATA_SOURCES.md, LICENSE) in root rather than
   relocating to `docs/` — GitHub renders/links them at root.
 - Verification: docs-only change; no code touched; no tests needed.
+- Committed as `1498013` and pushed to `origin/main` (2026-09-15).
+
+## 2026-09-15 | Devin | environment setup + first run
+
+- System Node v22 too old; installed portable Node v24.21.0 to `.tools/node/`
+  (gitignored via `.tools/` entry in `.gitignore` — only tracked change).
+- `npm ci` → 123 packages, 0 vulnerabilities. esbuild/puppeteer install
+  scripts blocked by allowScripts (non-blocking for dev).
+- `npm run doctor` → all green; keyless mode confirmed.
+- `npm run dev` → Vite 6.4.3 on http://localhost:4173, HTTP 200 verified.
